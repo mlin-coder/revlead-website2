@@ -5,21 +5,6 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 
 export const Route = createFileRoute("/pricing")({
-  head: () => ({
-    meta: [
-      { title: "Pricing — RevLeadAI.com" },
-      {
-        name: "description",
-        content:
-          "Transparent monthly pricing for AI automation built for automotive businesses. Starter, Growth, and Full Automation Partner tiers.",
-      },
-      { property: "og:title", content: "Pricing — RevLeadAI.com" },
-      {
-        property: "og:description",
-        content: "Three plans built around your shop's growth stage. No long contracts, no hidden fees.",
-      },
-    ],
-  }),
   component: PricingPage,
 });
 

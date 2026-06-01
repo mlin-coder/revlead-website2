@@ -12,21 +12,6 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 
 export const Route = createFileRoute("/services")({
-  head: () => ({
-    meta: [
-      { title: "Services — RevLeadAI.com" },
-      {
-        name: "description",
-        content:
-          "AI Missed Call Text-Back, AI Appointment Booking, and AI Lead Reactivation — built for auto repair shops, dealerships, and service centers.",
-      },
-      { property: "og:title", content: "Services — RevLeadAI.com" },
-      {
-        property: "og:description",
-        content: "Three AI systems that recover lost leads and book more appointments for automotive businesses.",
-      },
-    ],
-  }),
   component: ServicesPage,
 });
 

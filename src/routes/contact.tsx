@@ -11,21 +11,6 @@ import { toast } from "sonner";
 import { Toaster } from "@/components/ui/sonner";
 
 export const Route = createFileRoute("/contact")({
-  head: () => ({
-    meta: [
-      { title: "Book a Free Audit — RevLeadAI.com" },
-      {
-        name: "description",
-        content:
-          "Book a free 20-minute AI audit for your automotive business. We'll map exactly how many leads you're losing and what AI can recover.",
-      },
-      { property: "og:title", content: "Book a Free Audit — RevLeadAI.com" },
-      {
-        property: "og:description",
-        content: "Free 20-minute AI audit for auto shops, dealers, and service centers.",
-      },
-    ],
-  }),
   component: ContactPage,
 });
 

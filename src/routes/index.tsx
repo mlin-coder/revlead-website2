@@ -20,22 +20,6 @@ import dealershipLot from "@/assets/dealership-lot.jpg";
 import shopFloor from "@/assets/shop-floor.jpg";
 
 export const Route = createFileRoute("/")({
-  head: () => ({
-    meta: [
-      { title: "RevLeadAI.com — AI for Automotive Businesses" },
-      {
-        name: "description",
-        content:
-          "AI that recovers lost leads, automates follow-up, and books more appointments for auto repair shops, dealerships, and service centers.",
-      },
-      { property: "og:title", content: "RevLeadAI.com — AI for Automotive Businesses" },
-      {
-        property: "og:description",
-        content:
-          "Recover lost leads, automate follow-up, and book more appointments with AI built for automotive.",
-      },
-    ],
-  }),
   component: Index,
 });
 
